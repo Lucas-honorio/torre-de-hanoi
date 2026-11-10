@@ -1,4 +1,5 @@
-﻿# torre-de-hanoi
+
+## torre-de-hanoi
 
 Torre de Hanoi:
 Construa um programa em Assembly X86 que resolva o quebra-cabeça clássico conhecido como Torre de Hanoi. A Torre de Hanoi é um jogo que envolve três torres A, B e C, contendo N discos com tamanhos diferentes dispostos em ordem decrescente de tamanho, estando o maior embaixo e o menor no topo da pilha. O objetivo deste jogo é mover todos os discos da Torre A para a Torre C, podendo usar a Torre B como auxiliar, seguindo a única regra essencial: nenhum disco maior pode ser colocado sobre um disco menor.
@@ -17,7 +18,7 @@ Use uma das opções abaixor:
 - Se seu PC roda Linux, pode usar o ambiente NASM nativo.
 
 - Se quiser baixar o ambiente para Windows, pode usar o TASM (Borlando Turbo Assembler)  . https://sourceforge.net/projects/guitasm8086/ 
-Lembre-se: Há diferença de sintaxe entre programas no NASM e no TASM, já que são feitos para Sistemas Operacionais diferentes (Linux 64 bits e Windows/DOS 32 bits, respectivamente. 
+Lembre-se: Há diferença de sintaxe entre programas no NASM e no TASM, já que são feitos para Sistemas Operacionais diferentes Linux 64 bits e Windows/DOS 32 bits, respectivamente. 
 Entrega:
 Será no dia 30/11 com apresentação da equipe do código em execução em laboratório a ser definido.
 Enviar nesta data pelo Google Classroom:
@@ -40,3 +41,5 @@ Mova disco 1 da Torre B para a Torre A
 Mova disco 2 da Torre B para a Torre C
 Mova disco 1 da Torre A para a Torre C
 Concluido!
+
+
