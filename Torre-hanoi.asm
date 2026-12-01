@@ -118,7 +118,7 @@ hanoi:
     push    rdx         ; rdx = destino         => [rsp+8]
     push    rcx         ; rcx = aux         => [rsp]
 
-    ;1 chamada: hanoi(n-1, origem, auxiliar, destino)
+    ;1 chamada: hanoi(n-1, origem, auxiliar, destino) -> joga o disco para uma torre aux
     dec     rdi                     ; rdi = n-1 => dec vai subitrair 1 de um registrador ou da memoria
     mov     r8, rdx                 ; troca destino <-> auxiliar 
     mov     rdx, rcx                ; rdx = auxiliar (novo destino)
@@ -140,7 +140,7 @@ hanoi:
     mov     rdx, linha_len          ;define o tamanho do texto de "linhas"
     syscall                         ;manda o kernel ler os registradores
 
-    ;2 chamada: hanoi(n-1, auxiliar, destino, origem)
+    ;2 chamada: hanoi(n-1, auxiliar, destino, origem) -> leva o disco aux para o destino 
     mov     rdi, [rsp+24]           ; pega o que esta no começo 
     dec     rdi                     ; n-1
     mov     rsi, [rsp]              ; origem  = auxiliar
